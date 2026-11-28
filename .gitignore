@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# C++ build artifacts
+*.o
+udsf
+udsf_base
+udsf_multipart
+api_test
+api_test_multipart
+storage_test
+
+# Precompiled headers
+*.gch
+
+# IDE
+.vscode/
+
+# Logs
+*.log
